@@ -1,0 +1,2 @@
+import{$ as o,o as t,q as n,v as r}from"./index-B32tVQdx.js";const l={viewBox:"0 0 24 24",width:"1.2em",height:"1.2em"};function s(a,e){return t(),n("svg",l,[...e[0]||(e[0]=[r("path",{fill:"none",stroke:"currentColor","stroke-linecap":"round","stroke-linejoin":"round","stroke-width":"2",d:"m15 18l-6-6l6-6"},null,-1)])])}const c=o({name:"lucide-chevron-left",render:s});export{c as I};
+//# sourceMappingURL=chevron-left-D_VA0dSp.js.map

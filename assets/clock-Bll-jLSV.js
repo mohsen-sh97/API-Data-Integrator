@@ -1,0 +1,2 @@
+import{$ as r,o as t,q as n,v as e}from"./index-B32tVQdx.js";const c={viewBox:"0 0 24 24",width:"1.2em",height:"1.2em"};function s(i,o){return t(),n("svg",c,[...o[0]||(o[0]=[e("g",{fill:"none",stroke:"currentColor","stroke-linecap":"round","stroke-linejoin":"round","stroke-width":"2"},[e("circle",{cx:"12",cy:"12",r:"10"}),e("path",{d:"M12 6v6l4 2"})],-1)])])}const a=r({name:"lucide-clock",render:s});export{a as I};
+//# sourceMappingURL=clock-Bll-jLSV.js.map
