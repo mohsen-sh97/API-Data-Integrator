@@ -82,7 +82,7 @@ define(['./workbox-c6ace0a7'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "index.html",
-    "revision": "d38727e5219dae7816f5f06a29cbba16"
+    "revision": "21a376e7305eb124cf2f3cb6f86365d1"
   }, {
     "url": "assets/___vite-browser-external_crypto_commonjs-proxy-D5YG9L2f.js",
     "revision": null
