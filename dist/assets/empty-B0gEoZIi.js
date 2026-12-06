@@ -1,0 +1,2 @@
+import{_ as c,r as s,o as e,b as o,w as t,d as r,T as _,f as p}from"./index-CU3PJO7R.js";const m={};function f(i,l){const a=s("RouterView");return e(),o(a,null,{default:t(({Component:n})=>[r(_,{name:"fade",mode:"out-in",appear:""},{default:t(()=>[(e(),o(p(n)))]),_:2},1024)]),_:1})}const d=c(m,[["render",f],["__file","D:/API_Data_Inegrator/hoppscotch-2026.6.0/packages/hoppscotch-common/src/layouts/empty.vue"]]);export{d as default};
+//# sourceMappingURL=empty-B0gEoZIi.js.map

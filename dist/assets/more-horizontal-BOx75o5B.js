@@ -1,0 +1,2 @@
+import{$ as r,o as c,q as t,v as e}from"./index-CU3PJO7R.js";const n={viewBox:"0 0 24 24",width:"1.2em",height:"1.2em"};function i(s,o){return c(),t("svg",n,[...o[0]||(o[0]=[e("g",{fill:"none",stroke:"currentColor","stroke-linecap":"round","stroke-linejoin":"round","stroke-width":"2"},[e("circle",{cx:"12",cy:"12",r:"1"}),e("circle",{cx:"19",cy:"12",r:"1"}),e("circle",{cx:"5",cy:"12",r:"1"})],-1)])])}const a=r({name:"lucide-more-horizontal",render:i});export{a as I};
+//# sourceMappingURL=more-horizontal-BOx75o5B.js.map

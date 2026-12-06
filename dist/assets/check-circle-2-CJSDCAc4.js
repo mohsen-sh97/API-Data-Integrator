@@ -1,0 +1,2 @@
+import{$ as r,o as c,q as t,v as e}from"./index-CU3PJO7R.js";const n={viewBox:"0 0 24 24",width:"1.2em",height:"1.2em"};function i(l,o){return c(),t("svg",n,[...o[0]||(o[0]=[e("g",{fill:"none",stroke:"currentColor","stroke-linecap":"round","stroke-linejoin":"round","stroke-width":"2"},[e("circle",{cx:"12",cy:"12",r:"10"}),e("path",{d:"m9 12l2 2l4-4"})],-1)])])}const a=r({name:"lucide-check-circle-2",render:i});export{a as I};
+//# sourceMappingURL=check-circle-2-CJSDCAc4.js.map

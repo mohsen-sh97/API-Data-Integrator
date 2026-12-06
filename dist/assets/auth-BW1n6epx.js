@@ -1,0 +1,2 @@
+import{h as l,p as a,aB as r,aN as f,dF as s}from"./index-CU3PJO7R.js";function i(n){const e=l(a.auth.getCurrentUserStream(),a.auth.getCurrentUser());let t=null;r(()=>{e.value&&n(e.value),t=f(e,(u,o)=>{o===null&&u!==null&&n(u)})}),s(()=>{t==null||t()})}function m(n){const e=a.auth.getAuthEventsStream();let t=null;r(()=>{t=e.subscribe(u=>{n(u)})}),s(()=>{t==null||t.unsubscribe()})}export{m as a,i as o};
+//# sourceMappingURL=auth-BW1n6epx.js.map
